@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Horizon Studio | Creative Digital Portfolio</title>
+    <!-- External CSS -->
+    <link rel="stylesheet" href="style.css">
+    <!-- Font Awesome for Social Media & UI Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+    <!-- Top Reading Progress Bar (Dynamic via JS) -->
+    <div class="top-progress-container">
+        <div class="top-progress-bar" id="scrollProgressBar"></div>
+    </div>
+
+    <!-- Mobile Navigation Toggle -->
+    <button class="mobile-nav-toggle" id="mobileNavToggle" aria-label="Toggle Navigation">
+        <i class="fas fa-bars"></i>
+    </button>
+
+    <!-- 3. Vertical Side Navigation Bar -->
+    <nav class="side-nav" id="sideNav">
+        <div class="nav-brand">
+            <span class="brand-dot"></span>
+            <h2>Horizon</h2>
+        </div>
+        <ul class="nav-links">
+            <li><a href="#hero" class="nav-link active"><i class="fas fa-home"></i> <span>Home</span></a></li>
+            <li><a href="#gallery" class="nav-link"><i class="fas fa-images"></i> <span>Showcase</span></a></li>
+            <li><a href="#profile" class="nav-link"><i class="fas fa-user-astronaut"></i> <span>Profile</span></a></li>
+            <li><a href="#skills" class="nav-link"><i class="fas fa-chart-line"></i> <span>Progress</span></a></li>
+            <li><a href="#faq" class="nav-link"><i class="fas fa-question-circle"></i> <span>FAQs</span></a></li>
+            <li><a href="#portal" class="nav-link"><i class="fas fa-sign-in-alt"></i> <span>Member Login</span></a></li>
+        </ul>
+        <div class="nav-footer">
+            <p>&copy; 2026 Horizon Lab 7</p>
+        </div>
+    </nav>
+
+    <!-- Main Content Wrapper -->
+    <div class="main-content">
+
+        <!-- 1. Transparent Image Text (Hero Section) -->
+        <section id="hero" class="hero-section">
+            <div class="hero-overlay-box">
+                <span class="badge">DIGITAL DESIGN &amp; ARCHITECTURE</span>
+                <h1>Crafting Immersive Web Experiences</h1>
+                <p>Where modern aesthetics meet clean, responsive engineering. Explore interactive components, visual storytelling, and front-end craftsmanship.</p>
+                <a href="#gallery" class="btn primary-btn">Explore Showcase</a>
+            </div>
+        </section>
+
+        <!-- 4. Automatic Slideshow Section -->
+        <section id="gallery" class="section-container">
+            <div class="section-header">
+                <h2>Featured Works Showcase</h2>
+                <p>Automated visual gallery with interactive slide controls.</p>
+            </div>
+
+            <div class="slideshow-container">
+                <div class="slide fade">
+                    <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=1200&q=80" alt="Web Architecture">
+                    <div class="slide-caption">
+                        <h3>01 / Full-Stack Architecture</h3>
+                        <p>Building scalable, high-performance web applications with modern toolchains.</p>
+                    </div>
+                </div>
+
+                <div class="slide fade">
+                    <img src="https://images.unsplash.com/photo-1558655146-d09347e92766?auto=format&fit=crop&w=1200&q=80" alt="UI UX Design">
+                    <div class="slide-caption">
+                        <h3>02 / Human-Centered UI/UX</h3>
+                        <p>Designing intuitive interfaces grounded in accessibility and visual clarity.</p>
+                    </div>
+                </div>
+
+                <div class="slide fade">
+                    <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80" alt="Interactive Systems">
+                    <div class="slide-caption">
+                        <h3>03 / Interactive Motion &amp; Logic</h3>
+                        <p>Bringing static layouts to life with fluid JavaScript state management.</p>
+                    </div>
+                </div>
+
+                <!-- Manual Navigation Arrows -->
+                <button class="slide-arrow prev" id="prevSlide" aria-label="Previous Slide">&#10094;</button>
+                <button class="slide-arrow next" id="nextSlide" aria-label="Next Slide">&#10095;</button>
+            </div>
+
+            <!-- Slide Indicator Dots -->
+            <div class="dots-container">
+                <span class="dot" data-index="0"></span>
+                <span class="dot" data-index="1"></span>
+                <span class="dot" data-index="2"></span>
+            </div>
+        </section>
+
+        <!-- 5. Profile Card & 6. Progress Bar Grid -->
+        <section id="profile" class="section-container alt-bg">
+            <div class="two-col-grid">
+                
+                <!-- 5. Profile Card -->
+                <div class="profile-card">
+                    <div class="profile-banner"></div>
+                    <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=400&q=80" alt="Aria Vance Portrait" class="profile-avatar">
+                    <div class="profile-body">
+                        <h3>Aria Vance</h3>
+                        <p class="profile-title">Lead Front-End Architect &amp; UI Designer</p>
+                        <p class="profile-desc">Passionate about blending typography, responsive grids, and interactive JavaScript to build memorable digital products.</p>
+                        <div class="social-icons">
+                            <a href="#profile" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                            <a href="#profile" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                            <a href="#profile" aria-label="Dribbble"><i class="fab fa-dribbble"></i></a>
+                            <a href="#profile" aria-label="X Twitter"><i class="fab fa-x-twitter"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 6. Interactive Progress Bars -->
+                <div id="skills" class="progress-panel">
+                    <div class="panel-header">
+                        <h2>Technical Proficiency &amp; Project Milestones</h2>
+                        <p>Live skill metrics and current sprint completion status.</p>
+                    </div>
+
+                    <div class="skill-item">
+                        <div class="skill-info">
+                            <span>Semantic HTML5 &amp; Accessibility</span>
+                            <span class="skill-percent" data-target="95">0%</span>
+                        </div>
+                        <div class="progress-track">
+                            <div class="progress-fill" data-target="95"></div>
+                        </div>
+                    </div>
+
+                    <div class="skill-item">
+                        <div class="skill-info">
+                            <span>Modern CSS3, Flexbox &amp; Grid</span>
+                            <span class="skill-percent" data-target="90">0%</span>
+                        </div>
+                        <div class="progress-track">
+                            <div class="progress-fill" data-target="90"></div>
+                        </div>
+                    </div>
+
+                    <div class="skill-item">
+                        <div class="skill-info">
+                            <span>JavaScript (ES6+) &amp; DOM Manipulation</span>
+                            <span class="skill-percent" data-target="85">0%</span>
+                        </div>
+                        <div class="progress-track">
+                            <div class="progress-fill" data-target="85"></div>
+                        </div>
+                    </div>
+
+                    <div class="skill-item">
+                        <div class="skill-info">
+                            <span>Q4 Design System Rollout</span>
+                            <span class="skill-percent" data-target="72">0%</span>
+                        </div>
+                        <div class="progress-track">
+                            <div class="progress-fill accent-fill" data-target="72"></div>
+                        </div>
+                    </div>
+
+                    <button class="btn secondary-btn" id="animateBarsBtn">
+                        <i class="fas fa-sync-alt"></i> Replay Progress Animation
+                    </button>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- 7. Collapsible Section (Interactive FAQs) -->
+        <section id="faq" class="section-container">
+            <div class="section-header">
+                <h2>Frequently Asked Questions</h2>
+                <p>Click any topic below to dynamically expand or collapse details.</p>
+            </div>
+
+            <div class="accordion">
+                <div class="accordion-item">
+                    <button class="accordion-header">
+                        <span>How are responsive layouts structured in this project?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </button>
+                    <div class="accordion-content">
+                        <p>We combine CSS Grid for macro two-column structures and Flexbox for component alignment, paired with fluid viewport units and media queries so every element adapts cleanly across desktop, tablet, and mobile screens.</p>
+                    </div>
+                </div>
+
+                <div class="accordion-item">
+                    <button class="accordion-header">
+                        <span>How does the automated slideshow handle user interaction?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </button>
+                    <div class="accordion-content">
+                        <p>JavaScript cycles slides every 4 seconds using <code>setInterval()</code>. When a user clicks the previous/next arrows or indicator dots, the active timer resets cleanly to prevent jarring double-transitions.</p>
+                    </div>
+                </div>
+
+                <div class="accordion-item">
+                    <button class="accordion-header">
+                        <span>Can I customize the theme colors and typography?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </button>
+                    <div class="accordion-content">
+                        <p>Yes! All colors, shadows, and spacing tokens are defined as CSS custom properties inside <code>:root</code> at the top of <code>style.css</code>, allowing instant global theme updates.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 2. Form on Image (Login / Sign-Up Overlay) -->
+        <section id="portal" class="form-image-section">
+            <div class="form-card">
+                <div class="form-tabs">
+                    <button class="tab-btn active" id="loginTab">Member Login</button>
+                    <button class="tab-btn" id="signupTab">Create Account</button>
+                </div>
+
+                <form id="authForm">
+                    <h2 id="formTitle">Welcome Back</h2>
+                    <p id="formSubtitle">Sign in to access project files and client previews.</p>
+
+                    <div class="input-group hidden" id="nameGroup">
+                        <label for="fullName">Full Name</label>
+                        <input type="text" id="fullName" placeholder="e.g., Aria Vance">
+                    </div>
+
+                    <div class="input-group">
+                        <label for="email">Email Address</label>
+                        <input type="email" id="email" placeholder="you@example.com" required>
+                    </div>
+
+                    <div class="input-group">
+                        <label for="password">Password</label>
+                        <input type="password" id="password" placeholder="••••••••" required>
+                    </div>
+
+                    <button type="submit" class="btn primary-btn full-width" id="formSubmitBtn">Sign In</button>
+                    <p class="form-feedback" id="formFeedback"></p>
+                </form>
+            </div>
+        </section>
+
+    </div>
+
+    <!-- External JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
